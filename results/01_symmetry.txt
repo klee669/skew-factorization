@@ -1,0 +1,15 @@
+01_symmetry.jl — (n,r) = (3,2), rational tangent constraints
+Julia 1.12.6 | aarch64-Darwin | Julia threads: 1 | BLAS threads: 2
+
+From the repository root:
+julia --project=. --threads=1 -e '
+    using LinearAlgebra
+    BLAS.set_num_threads(2)
+    f = "01_symmetry.jl"
+    println(include_string(Main, join(readlines(f)[1:9], "\n"), f))
+'
+
+Output:
+(n = 3, r = 2, generic_rank = 5, accepted_samples = 22, stable = 6, annihilated = true, contained = true, same_space = false, computed_dimension = 17, natural_dimension = 9)
+
+The computed dimension is for the kernel of the sampled exact constraints.

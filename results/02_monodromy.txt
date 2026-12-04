@@ -1,0 +1,15 @@
+02_monodromy.jl — (n,r) = (3,2), seed 73
+Julia 1.12.6 | aarch64-Darwin | Julia threads: 1 | BLAS threads: 2
+
+From the repository root:
+julia --project=. --threads=1 -e '
+    using LinearAlgebra
+    BLAS.set_num_threads(2)
+    f = "02_monodromy.jl"
+    println(include_string(Main, join(readlines(f)[1:7], "\n"), f))
+'
+
+Output:
+(n = 3, r = 2, seed = 73, count = 6, trace = 1.4510053540587592e-16, trace_passed = true, returncode = :success, tracked_loops = 24, maximum_residual = 5.084229945850415e-13)
+
+The loop count and floating-point diagnostics can vary across runs.

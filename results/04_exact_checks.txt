@@ -1,0 +1,19 @@
+04_exact_checks.m2 — (n,r) = (4,3), quartic ideal over QQ
+Macaulay2 1.26.06 | aarch64-Darwin
+
+From the repository root:
+sed -n '1,7p;27,39p' 04_exact_checks.m2 | M2 -q --stop --no-readline
+
+Selected output:
+(dim(R43/J43), degree(R43/J43), numcols mingens J43)
+o13 = (13, 22, 15)
+
+elapsedTiming isPrime J43
+o14 = true
+      -- 9.84861 seconds
+
+(phi43(gens J43) == 0, genericRank Q43)
+o18 = (true, 13)
+
+symmetryDimension J43
+o19 = 17

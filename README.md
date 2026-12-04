@@ -19,6 +19,8 @@ In VS Code, activate this Julia project and send statements or complete function
 | [`03_interpolation.jl`](03_interpolation.jl) | Dense and symmetry-block interpolation on sampled products, with rational recovery in selected cases. |
 | [`04_exact_checks.m2`](04_exact_checks.m2) | Primality, dimension, degree, pullbacks, and other exact checks. |
 
+See [`results/`](results/) for one recorded local run per script, with commands and outputs.
+
 ## Cluster runs
 
 Sections marked **Palmetto** reproduce the cluster settings. Select one case at a time. The original large monodromy jobs used 32 Julia threads, 128 GB RAM, and a 72-hour Slurm limit (69-hour internal timeout). Large symmetry and interpolation jobs requested 32 cores and up to 180 GB and 240 GB RAM, respectively. Set BLAS threads separately for these runs if needed.
